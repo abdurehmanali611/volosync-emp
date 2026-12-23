@@ -48,6 +48,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Toaster position="top-right" richColors />
         </ThemeProvider>
       </body>
+      <script
+        defer
+        src="https://volosync-analytics.apxcore.io/script.js"
+        data-website-id="eb5d2560-3319-4ded-8e75-c0c1c11a000e"
+      ></script>
     </html>
   );
 }
