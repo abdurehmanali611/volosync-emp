@@ -1,6 +1,7 @@
 "use client";
 
 import type { ReactNode } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -131,9 +132,13 @@ export function EmpAppShell({
               ) : null}
             </div>
             <div className="mt-1 flex items-center gap-1.5">
-              <span className="inline-flex h-4 w-4 items-center justify-center rounded bg-linear-to-br from-cyan-400 to-emerald-400 text-[8px] font-bold text-slate-950 ring-1 ring-cyan-300/40">
-                VS
-              </span>
+              <Image
+                src="/assets/volosync-mark.png"
+                alt=""
+                width={16}
+                height={16}
+                className="size-4 object-contain"
+              />
               <p className="text-[10px] font-medium uppercase tracking-[0.2em] text-cyan-300/90">
                 VoloSync · ESS
               </p>
